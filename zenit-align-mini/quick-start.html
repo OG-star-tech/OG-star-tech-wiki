@@ -1,0 +1,57 @@
+<!--
+title: 第一次使用 Zenit Align Mini
+description: 从开箱架设、供电和首次校准，到全自动对极轴、目视观星与固件更新。
+published: false
+date: 2027-01-01T08:23:46.225Z
+tags: zenit align mini, 天文智能云台
+editor: code
+dateCreated: 2027-01-01T08:23:46.225Z
+-->
+
+<div class="zam-guide">
+<p class="zg-intro">先把云台装稳并接通电源。第一次校准完成后，选择拍摄或目视观星。</p>
+<h2 id="prepare">架设与供电</h2>
+<div class="zg-pair">
+<div><h3>清点配件</h3><p>主机已预装 Vixen 鸠尾夹，随箱附赠 USB-C 线缆。请另备稳固的三脚架、支持 <strong>12 V 输出的 USB-C PD 电源</strong>和观测器材。</p>
+<h3>固定云台</h3><p>拆下球形云台，把底座直接拧到三脚架的 3/8 英寸螺柱上。按<a href="/zh/zenit-align-mini/installation">安装指南</a>固定上方器材并锁紧。为线缆留出转动空间。</p>
+<h3>接通电源</h3><p>电源线接左侧标有 <b>POWER</b> 的接口，右侧 <b>DATA</b> 用于传输数据。接通后，高度轴会自动回零，请勿触碰转动部件。</p></div>
+<div class="zg-picture"><img src="/zenit-align-mini/front.jpg" alt="云台正面及底部双接口"><p class="zg-caption">面对镜头，左侧为供电口</p></div>
+</div>
+<h2 id="first">首次校准</h2>
+<p>等云台回零，在室外等待 GPS 获取位置和时间。用手机<a href="/zh/zenit-align-mini/connection">扫码连接</a>，打开控制台。先用气泡水平仪调平底座。建议在网页控制台依次完成<a href="/zh/zenit-align-mini/calibration#level">水平校准</a>和<a href="/zh/zenit-align-mini/calibration#compass">指南针校准</a>。</p>
+<h2 id="polar">拍摄星空 · 全自动对极轴</h2>
+<p>确认赤道仪极轴与内置相机朝向一致，相机前方有可辨认的星空。检查器材和线缆不会干涉云台转动。</p>
+<ul><li><b>网页启动</b>　在主页点「开始对准」。如需中止，点「停止」。</li>
+<li><b>机身启动</b>　看到「就绪」时单击并松开。屏幕提示「按住开始」后，在 5 秒内再次按住约 1.5 秒，确认启动。</li></ul>
+<p>云台拍摄并解析星图，自动调整极轴，再拍一张星图校验剩余误差。看到「对准成功」后，检查读数是否满足拍摄要求。若结果为估算值，先检查水平，再重新对准。</p>
+<h3>二次校验后，还会继续调整吗？</h3>
+<p>剩余误差超过阈值，且还没达到调整次数上限时，云台会继续调整。两项参数均可在「设置 → 对准」中修改。</p>
+<table><thead><tr><th>对准参数</th><th>默认值</th></tr></thead><tbody><tr><td>误差阈值</td><td>60 角秒（1 角分）</td></tr><tr><td>调整次数上限</td><td>2 次</td></tr></tbody></table>
+<p>阈值是调整目标，本次实际误差请看校验结果。 <a href="/zenit-align-mini/zenit-align-mini-zh.pdf#page=10">读懂对准结果（PDF 第 10 页）</a></p>
+<h2 id="blind">天极被遮挡怎么办？</h2>
+<p>夜间，楼房或树木挡住天极时，只要内置相机还能看到星点，云台就会<strong>自动进入盲对准</strong>。云台先解析可见星区，确定当前朝向，再按推算的方向和角度移动到位。</p>
+<div class="zg-callout"><div><strong>盲对准误差可控制在 3 角分以内</strong><p>这一精度要求底座已调平、设备工作正常、观测地点坐标准确，且内置相机能拍到可供解析的星点。实际结果受观测条件影响。</p></div></div>
+<h3>白天可以对准吗？</h3>
+<p>日间盲对准尚未开放，计划随固件更新提供。届时将结合内置传感器、观测地点坐标、海拔和时间推算方向，也可借助太阳位置辅助对准。目前没有确定的上线日期。</p>
+<h2 id="guard">长时间拍摄时，如何监测极轴？</h2>
+<p>「极轴守护」默认关闭。需要时，在「设置 → 对准」中开启。天极可见时，云台默认<strong>每分钟复查一次</strong>，偏差<strong>超过 5 角分</strong>时会自动重新对准。复查间隔和触发阈值都可以修改。</p>
+<h2 id="visual">今晚，想看哪颗星？</h2>
+<p>用<a href="/zh/zenit-align-mini/installation#visual">目视望远镜</a>观星时，选择经纬模式，无需对极轴。</p>
+<ol><li>先检查水平、定位和回零状态，确认内置相机能看到星空。</li>
+<li>在控制台打开「星表」并切换到「目视观星」，筛选当前位于地平线以上的天体。</li>
+<li>选择目标，启动自动寻星。云台转动停止后，从目镜观察。目标偏离中心时，用微调功能居中。</li></ol>
+<p>结束观测时，在网页点「停止」。当前版本会让云台保持在停止时的位置，后续固件可能调整这一行为。 <a href="/zenit-align-mini/zenit-align-mini-zh.pdf#page=14">跟踪与目镜校准（PDF 第 14 页）</a></p>
+<h2 id="field">野外没网照样对极轴</h2>
+<p>云台内置计算单元和星表，可独立运行。没有互联网时，手机也可以通过云台自身的 Wi-Fi 查看状态。</p>
+<ul><li><b>相机除雾加热</b>　默认开启，不支持手动更改，有助于减少镜头结露。</li>
+<li><b>声音提醒</b>　云台会在必要时发出提示音。听到提示音后请查看机身屏幕，了解当前状态。具体提醒方式可能随固件更新而变化。</li></ul>
+<h2 id="update">如何更新固件（OTA）？</h2>
+<ol><li>先在有互联网的地方，把适用于 Zenit Align Mini 的更新文件下载到手机或电脑，记好文件的保存位置。</li>
+<li><a href="/zh/zenit-align-mini/connection">连接云台</a>，在浏览器中打开设备控制台，进入固件更新页面。</li>
+<li>选择本地更新文件并上传到云台。按提示完成更新，期间请保持供电。</li></ol>
+<h2 id="support">国内技术支持</h2>
+<div class="zg-service-box"><div><p>使用中遇到问题，可联系<strong>淘宝客服</strong>，或在<a href="/zh/community">微信群</a>、<strong>QQ群</strong>咨询。请说明设备型号、系统版本和遇到问题时的操作步骤。</p>
+<p>如需提供诊断日志，在「设置 → 高级 → 诊断与支持」中导出。 <a href="/zenit-align-mini/zenit-align-mini-zh.pdf#page=16">维护与服务（PDF 第 16 页）</a></p></div>
+<div class="zg-picture"><img width="148" height="148" src="/zenit-align-mini/wiki-cn.svg" alt="国内 Wiki 二维码，https://wiki.ogstartech.cn/"><p class="zg-caption">扫码访问国内 Wiki</p></div></div>
+<p class="zg-more"><a href="/zh/zenit-align-mini">返回产品指南</a>　<a href="/zenit-align-mini/zenit-align-mini-zh.pdf">中文说明书 PDF</a></p>
+</div>
