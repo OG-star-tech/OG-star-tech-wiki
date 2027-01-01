@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="410" viewBox="0 0 760 410" role="img" aria-labelledby="title desc">
+  <title>赤道仪与云台顶部鸠尾夹的连接方式</title>
+  <desc id="desc">将 Vixen 鸠尾板上的 3/8 英寸螺栓向上拧入赤道仪底部的内螺纹，再将鸠尾板装入云台顶部的鸠尾夹并锁紧。金色虚线标出鸠尾板的安装位置。</desc>
+  <defs>
+    <pattern id="section" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#dfe7ed"></rect>
+      <path d="M-1 1 1-1M-1 11 11-1M9 11 11 9" stroke="#a3b6c5" stroke-width="1.3"></path>
+    </pattern>
+    <linearGradient id="steel">
+      <stop stop-color="#40566b"></stop>
+      <stop offset=".13" stop-color="#536c81"></stop>
+      <stop offset=".8" stop-color="#40586d"></stop>
+      <stop offset="1" stop-color="#32485c"></stop>
+    </linearGradient>
+    <linearGradient id="knob" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a3b3c1"></stop>
+      <stop offset=".25" stop-color="#edf3f7"></stop>
+      <stop offset=".75" stop-color="#c1ced9"></stop>
+      <stop offset="1" stop-color="#92a6b7"></stop>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="410" fill="#f4f6f8"></rect>
+  <g stroke="#22394d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="url(#steel)" d="M67 24H301V45L325 56V82L318 89H50L43 82V56L67 45Z"></path>
+    <path d="M68 46H300M47 61H321" stroke="#a0b5c5" stroke-width="2" opacity=".6"></path>
+    <path d="M131 24L139 36L131 54L141 70L135 89H233L227 74L237 56L229 40L236 24Z" fill="url(#section)" stroke-width="2"></path>
+    <path fill="#f4f6f8" d="M162 92V87L167 83L162 79L167 75L162 71L167 67L162 63L167 59L162 55L167 51L162 47L168 41H200L206 47L201 51L206 55L201 59L206 63L201 67L206 71L201 75L206 79L201 83L206 87V92" stroke="#916017"></path>
+    <path d="M184 23V84M184 251V347" stroke-dasharray="12 6 2 6" stroke="#8ca1b1" stroke-width="1.7"></path>
+    <path d="M184 137V101M171 114L184 101L197 114" stroke="#bc7d0d" stroke-width="6" fill="none"></path>
+    <path d="M77 251V289M291 251V289" stroke="#8197a8" stroke-dasharray="5 7" stroke-width="2"></path>
+    <path d="M90 189H278L291 242L288 246H80L77 242Z" fill="url(#section)"></path>
+    <path d="M90 189L77 242M278 189L291 242" stroke="#b3790e" stroke-width="4"></path>
+    <path d="M162 189H206V218H225V246H143V218H162Z" fill="#f4f6f8" stroke-width="2.3"></path>
+    <path fill="#efb84b" stroke="#805614" d="M166 220V155L172 149H196L202 155V220Z"></path>
+    <path d="M166 162L202 156M166 170L202 164M166 178L202 172M166 186L202 180M166 194L202 188M166 202L202 196M166 210L202 204M166 218L202 212" stroke="#805614" stroke-width="2.2"></path>
+    <path d="M148 220H220V238L216 242H152L148 238Z" fill="#efb84b" stroke="#805614"></path>
+    <path d="M153 225H215" stroke="#ffdb8d" stroke-width="2.5"></path>
+    <path d="M90 294H278L291 347L288 351H80L77 347Z" fill="#f5cc74" fill-opacity=".22" stroke="#b5790b" stroke-width="2.5" stroke-dasharray="7 6"></path>
+    <path fill="url(#knob)" d="M331 318H387V338H331Z" stroke-width="2.5"></path>
+    <path d="M349 319L345 337M356 319L352 337M363 319L359 337M370 319L366 337M377 319L373 337" stroke-width="2" stroke="#60798d"></path>
+    <path fill="url(#knob)" d="M377 309H387V347H377Z" stroke-width="2.5"></path>
+    <rect x="387" y="299" width="35" height="58" rx="6" fill="url(#knob)"></rect>
+    <path d="M390 309H419M390 347H419" stroke="#8297a7" stroke-width="2"></path>
+    <path fill="#31495e" d="M313 309H341V389H313Z"></path>
+    <path fill="url(#steel)" d="M33 307H86L74 352H294L282 307H330V390H33Z"></path>
+    <path d="M39 314H78M290 314H324M40 383H323" stroke="#91a7ba" stroke-width="2.2" opacity=".65"></path>
+    <path d="M86 307L74 352M282 307L294 352" stroke="#b3790e" stroke-width="3.5"></path>
+  </g>
+  <g fill="none" stroke="#667f93" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M337 69H414L432 51H447M299 219H414L432 201H447M353 375H407L432 350H447"></path>
+    <g fill="#667f93">
+      <circle cx="337" cy="69" r="3"></circle>
+      <circle cx="299" cy="219" r="3"></circle>
+      <circle cx="353" cy="375" r="3"></circle>
+    </g>
+  </g>
+  <g font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <g font-size="29" font-weight="700" fill="#1f374b">
+      <text x="467" y="55">赤道仪底部</text>
+      <text x="467" y="205">Vixen 鸠尾板</text>
+      <text x="467" y="354">云台顶部鸠尾夹</text>
+    </g>
+    <g font-size="24" font-weight="500" fill="#3e586d">
+      <text x="467" y="91">3/8 英寸内螺纹</text>
+      <text x="467" y="241">3/8 英寸螺栓向上拧入</text>
+      <text x="467" y="390">装入鸠尾板并锁紧</text>
+    </g>
+  </g>
+</svg>
