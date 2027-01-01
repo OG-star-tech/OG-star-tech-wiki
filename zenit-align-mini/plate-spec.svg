@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="426" viewBox="0 0 760 426" role="img" aria-labelledby="title desc">
+  <title>Vixen 鸠尾板选型示意</title>
+  <desc id="desc">示例鸠尾板长 65 毫米，宽 43 毫米，厚 15 毫米。俯视时，螺孔从左到右依次为 M6、1/4 英寸、3/8 英寸、1/4 英寸。端面斜边与底面夹角为 75°。仅供选型参考。</desc>
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2=".55">
+      <stop stop-color="#40566b"></stop>
+      <stop offset=".33" stop-color="#536c81"></stop>
+      <stop offset="1" stop-color="#32485c"></stop>
+    </linearGradient>
+    <pattern id="section" patternUnits="userSpaceOnUse" width="12" height="12">
+      <rect width="12" height="12" fill="#e2eaf0"></rect>
+      <path d="M-1 1 1-1M-1 13 13-1M11 13 13 11" fill="none" stroke="#a6bac8" stroke-width="1.5"></path>
+    </pattern>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto-start-reverse">
+      <path d="M0 1 12 5 0 9Z" fill="#526e83"></path>
+    </marker>
+  </defs>
+  <rect width="760" height="426" fill="#f4f6f8"></rect>
+  <path d="M428 31V377" stroke="#d6dfe7" stroke-width="2"></path>
+  <g font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle">
+    <g font-size="28" font-weight="700" fill="#1f374b">
+      <text x="238" y="46">螺孔位置</text>
+      <text x="592" y="46">端面轮廓</text>
+    </g>
+    <g stroke="#22394d" stroke-width="3" stroke-linejoin="round">
+      <rect x="82" y="117" width="312" height="206.4" fill="url(#steel)"></rect>
+      <path d="M82 136.3H394M82 304.1H394" stroke="#a3bacb" stroke-width="2.5"></path>
+      <path d="M82 117H394V136.3H82ZM82 304.1H394V323.4H82Z" fill="#20374c" opacity=".42"></path>
+      <path d="M94 220.2H382" stroke="#a8bfd0" stroke-width="1.6" stroke-dasharray="15 6 3 6"></path>
+      <g fill="#f4f6f8" stroke-width="4">
+        <circle cx="109" cy="220.2" r="14.4"></circle>
+        <circle cx="194" cy="220.2" r="15.2"></circle>
+        <circle cx="259" cy="220.2" r="22.9" fill="#ffe4a6" stroke="#916017"></circle>
+        <circle cx="321" cy="220.2" r="15.2"></circle>
+      </g>
+      <path d="M109 101V117M194 101V117M321 101V117" stroke="#617f97" stroke-width="2.4"></path>
+      <path d="M109 117V199M194 117V198M321 117V198" stroke="#d9e5ee" stroke-width="2.4"></path>
+      <path d="M259 101V117" stroke="#a0690c" stroke-width="3"></path>
+      <path d="M259 117V191" stroke="#ffce70" stroke-width="3"></path>
+      <path d="M462 264L486.1 174H695.9L720 264Z" fill="url(#section)"></path>
+      <path d="M486.1 174 462 264H552M695.9 174 720 264" fill="none" stroke="#aa6c09" stroke-width="4"></path>
+      <path d="M474.4 217.6A48 48 0 0 1 510 264" fill="none" stroke="#86540b" stroke-width="3"></path>
+    </g>
+    <g font-size="26" font-weight="600" fill="#1f374b">
+      <text x="109" y="90">M6</text>
+      <text x="194" y="90">1/4″</text>
+      <text x="259" y="90" fill="#875405">3/8″</text>
+      <text x="321" y="90">1/4″</text>
+    </g>
+    <g fill="none" stroke="#7891a6" stroke-width="2">
+      <path d="M74 117H23M74 323.4H23M82 332V378M394 332V378"></path>
+      <path d="M702 174H738M725 264H738"></path>
+      <g stroke="#526e83" marker-start="url(#arrow)" marker-end="url(#arrow)"><path d="M32 117V323.4"></path><path d="M82 365H394"></path><path d="M731 174V264"></path></g>
+      <path d="M731 167V144H675" stroke="#526e83"></path>
+    </g>
+    <g font-size="26" font-weight="600" fill="#314e65">
+      <g transform="translate(32 220) rotate(-90)">
+        <rect x="-49" y="-19" width="98" height="38" fill="#f4f6f8"></rect>
+        <text y="9">43 mm</text>
+      </g>
+      <rect x="189" y="345" width="98" height="39" fill="#f4f6f8"></rect>
+      <text x="238" y="374">65 mm</text>
+      <text x="623" y="152">15 mm</text>
+      <text x="549" y="240" font-size="29" fill="#754609" stroke="#e2eaf0" stroke-width="6" paint-order="stroke">75°</text>
+    </g>
+    <g font-size="23" fill="#3e586d">
+      <text x="591" y="323">左图金色螺孔</text>
+      <text x="591" y="364" font-size="29" font-weight="700" fill="#875405">3/8 英寸</text>
+    </g>
+    <text x="380" y="411" font-size="23" fill="#4c6377">选型示意，非加工图</text>
+  </g>
+</svg>
