@@ -1,0 +1,40 @@
+<!--
+title: 故障排查、重置与技术支持
+description: 按机身提示检查供电、网络、定位和星图，了解如何导出日志、还原设置或恢复出厂。
+published: true
+date: 2027-01-01T08:50:23.298Z
+tags: zenit align mini, 天文智能云台
+editor: code
+dateCreated: 2027-01-01T08:50:23.298Z
+-->
+
+<div class="zam-guide">
+<p class="zg-intro">先记下屏幕提示，再看「设备状态」中哪一项异常。遇到连接或定位问题时，先按下面的步骤检查，通常无需恢复出厂。</p>
+<p class="zg-choices"><a href="#power">供电与回零</a>　<a href="#network">热点与网页</a>　<a href="#sky">定位与星图</a>　<a href="#reset">忘记密码</a>　<a href="#support">联系支持</a></p>
+<h2 id="status">如何查看设备状态？</h2>
+<div class="zg-method"><div><div class="zg-oled">设备状态<strong>控制　正常</strong>定位　正常<br>星图　正常<br>磁场　正常</div><small>机身屏幕示意</small></div><div><ol><li>在机身「主页」双击按键，进入「高度轴回零」。</li><li><b>单击</b>打开「设备状态」。此处长按会启动回零，查看状态只需单击。</li><li>选中异常项后单击，查看具体原因。若显示「尚未就绪」，请先处理异常项再启动。</li></ol></div></div>
+<h2 id="power">回零失败，或某个轴不转</h2>
+<ol><li>检查电源输出规格是否列出 <b>PD 12 V</b>。使用充电宝时也要核对 12 V 这一档。</li>
+<li>面对镜头，线缆应插在左侧 <b>POWER</b> 口。右侧 <b>DATA</b> 口用于数据传输。检查接头是否松动、镜筒与线缆是否挡住行程。</li>
+<li>确认没有正在安装的更新，再断电重启。正常上电后高度轴会自动回零，请勿用手推动转轴。</li>
+<li>需要手动回零时，在「高度轴回零」页长按约 1.5 秒。若持续卡住或回零失败，请停止反复尝试，记录现象并<a href="#support">联系技术支持</a>。</li></ol>
+<h2 id="network">找不到热点，或控制台打不开</h2>
+<table class="zg-problems"><thead><tr><th>现象</th><th>检查方法</th></tr></thead><tbody><tr><td>找不到云台热点</td><td>在机身「网络」页核对热点名。如果云台已连到其他网络，单击选择「切换模式」，长按 5 秒切回热点模式，再查看网络名称。</td></tr><tr><td>手机无法扫码</td><td>从「网络」页再双击显示二维码。仍无法识别时，在手机无线设置中选择屏幕显示的热点并输入对应密码。</td></tr><tr><td>提示没网</td><td>选择「保持连接」。确认手机仍连着云台 Wi-Fi，本地控制无需互联网。</td></tr><tr><td>网页打不开</td><td>在浏览器地址栏输入 https:// 和机身显示的地址。使用手机热点时地址可能变化。<a href="/zh/zenit-align-mini/connection#web">查看完整访问方法</a></td></tr><tr><td>忘记密码</td><td>连接 Wi-Fi 的密码可在机身「网络」页查看。若忘记网页控制台密码，请先了解下方<a href="#reset">恢复出厂的影响</a>。</td></tr></tbody></table>
+<h2 id="sky">定位、星图与对准提示</h2>
+<table class="zg-problems"><thead><tr><th>机身提示</th><th>建议操作</th></tr></thead><tbody><tr><td>时间未同步</td><td>在室外等待 GPS 定位，或打开网页控制台同步时间。重新确认观测地点和时间。</td></tr><tr><td>未找到星点或天空被遮挡</td><td>检查内置相机是否起雾、镜头前是否有障碍物。只要还有可解析的星区，天极被挡时也能<a href="/zh/zenit-align-mini/polar-alignment#blind">夜间盲对准</a>。</td></tr><tr><td>未锁定</td><td>调平底座，确认器材已锁紧。手离开云台，等待设备稳定后再试。</td></tr><tr><td>已取消</td><td>云台停在原位。确认转动范围没有障碍物，即可重新发起对准。</td></tr><tr><td>估算结果或未校验</td><td>查看<a href="/zh/zenit-align-mini/polar-alignment#result">对准状态和误差读数</a>，核对底座水平与校验选项。</td></tr><tr><td>更新失败</td><td>记录提示，待更新停止后重新打开更新页。<a href="/zh/zenit-align-mini/firmware#trouble">核对更新包与版本</a></td></tr></tbody></table>
+<p>夜间相机除雾加热默认开启，无法手动更改。听到声音提醒时，请先看屏幕提示。提醒方式可能随固件更新变化。</p>
+<h2 id="logs">如何导出日志？</h2>
+<p>能进入控制台时，打开「设置 → 高级 → 诊断与支持」，导出日志并保存到手机或电脑。记录出现问题的时间、当时的操作步骤和屏幕提示，方便客服定位对应记录。</p>
+<h2 id="reset">重启、还原设置和恢复出厂有什么区别？</h2>
+<ul><li><b>重启</b>　确认没有正在进行的更新，断开电源，再重新接通。适合先排查临时异常。</li>
+<li><b>还原默认设置</b>　在「设置 → 高级 → 重置」中选择「还原默认设置」。会保留 Wi-Fi、网页密码和校准数据，无法用来找回网页密码。</li>
+<li><b>恢复出厂设置</b>　忘记网页密码时需要使用。会清除设置、网络、密码、位置、校准数据及日志，保留已安装的系统。</li></ul>
+<div class="zg-callout zg-warn"><strong>恢复出厂会清除数据</strong><p>如能进入控制台，请先导出日志。仅在确定需要恢复出厂时，才执行下面的两次长按。</p></div>
+<ol><li>长按机身按键约 10 秒，看到「确认恢复出厂设置？」后松开。</li>
+<li>确认要清除数据，再长按约 10 秒完成确认。</li>
+<li>等待恢复完成，重新<a href="/zh/zenit-align-mini/connection">连接云台</a>，再做<a href="/zh/zenit-align-mini/calibration">水平和指南针校准</a>。</li></ol>
+<h2 id="support">国内技术支持与用户交流</h2>
+<p>用户交流　<a href="/zh/community">微信群</a>　·　<a href="/zh/community">QQ 群</a></p><p>请用微信扫描交流页上的群二维码。想加入 QQ 群，可向淘宝客服咨询。</p>
+<p>反馈故障时，请说明设备型号、系统版本、故障现象及复现步骤。序列号、诊断日志等资料请私下发给客服，避免在群聊中公开个人信息。</p>
+<p class="zg-more"><a href="/zh/zenit-align-mini">返回产品指南</a>　<a href="/zenit-align-mini/zenit-align-mini-zh-v2-1.pdf">中文说明书 PDF</a></p>
+</div>
