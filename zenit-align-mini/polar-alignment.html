@@ -1,0 +1,40 @@
+<!--
+title: 全自动对极轴与极轴守护
+description: 按键与网页启动、校验读数、夜间盲对准和长时间拍摄时的极轴复查。
+published: true
+date: 2027-01-01T08:50:33.630Z
+tags: zenit align mini, 天文智能云台
+editor: code
+dateCreated: 2027-01-01T08:50:33.629Z
+-->
+
+<div class="zam-guide">
+<p class="zg-intro">用赤道仪拍摄时，先让云台对准极轴。只想通过目镜观星，可以直接看<a href="/zh/zenit-align-mini/visual">目视观星与自动寻星</a>。</p>
+<p class="zg-choices"><a href="#start">开始对准</a>　<a href="#result">看懂读数</a>　<a href="#blind">天极被挡</a>　<a href="#guard">极轴守护</a></p>
+<h2 id="prepare">开始前检查什么？</h2>
+<ul><li><b>安装方向</b>　<a href="/zh/zenit-align-mini/installation#eq">装好赤道仪</a>，确认极轴与内置相机朝向一致。第一次使用或恢复出厂后，先做<a href="/zh/zenit-align-mini/calibration">水平和指南针校准</a>。</li>
+<li><b>底座水平</b>　在「主页 → 工具 → 水平」检查倾角。默认允许底座倾斜在 1.5° 以内。尽量调平，尤其是天极被挡时。</li>
+<li><b>回零与定位</b>　等高度轴回零、GPS 获取到观测地位置和时间。尚未就绪时，先看<a href="/zh/zenit-align-mini/troubleshooting#status">机身设备状态</a>。</li>
+<li><b>视野和活动空间</b>　让云台内置相机能拍到星点。给线缆留够活动空间，手离开转动部件。</li></ul>
+<h2 id="start">用机身按键或网页启动</h2>
+<div class="zg-method"><div><div class="zg-oled">对极轴<strong>按住开始</strong>单击取消</div><small>机身确认画面示意</small></div><div><h3>用机身按键</h3><p>看到「就绪」时单击并松开。屏幕提示「按住开始」后，在 <b>5 秒内</b>再次按住约 <b>1.5 秒</b>，确认启动。若想取消，在确认画面单击即可。</p></div></div>
+<h3>用网页控制台</h3><p><a href="/zh/zenit-align-mini/connection#web">打开控制台</a>，在主页点「开始对准」。中途需要取消时点「停止」。</p>
+<p>启动后，云台先拍摄并解析星图，再调整极轴。二次校验时，云台会重新拍摄一张星图，测量调整后的剩余误差。请等待校验结束，期间不要触碰器材。</p>
+<h2 id="result">怎样判断对准成功？</h2>
+<p>先看状态，再看数字。校验过程中读数可能变化。示例中，最终误差为 <b>12.6 角秒</b>，小于 1 角分。</p>
+<div class="zg-readouts"><div><div class="zg-oled">正在校验<strong>16.2″</strong></div><small>仍在测量，请等待</small></div><div><div class="zg-oled">对准成功 · 已校验<strong>12.6″</strong></div><small>本次剩余误差示例</small></div></div>
+<p><strong>1′ = 60″</strong>。单撇表示角分，双撇表示角秒。读数越小，表示测得的剩余极轴误差越小。</p>
+<table class="zg-problems"><thead><tr><th>屏幕状态</th><th>接下来怎么做</th></tr></thead><tbody><tr><td>已校验</td><td>用最终误差判断是否满足本次拍摄要求。若上方设备反复测出同方向偏差，检查<a href="/zh/zenit-align-mini/offset">安装偏移</a>。</td></tr><tr><td>估算结果</td><td>当前读数为估算值。先检查底座水平、观测地坐标和星区能见度，再重新对准。</td></tr><tr><td>未校验</td><td>本次没有完成二次校验。核对当前模式和校验选项，需要实测结果时重新对准。</td></tr><tr><td>对准失败</td><td>记下屏幕提示，按<a href="/zh/zenit-align-mini/troubleshooting#sky">星图、水平与定位排查</a>逐项处理。</td></tr><tr><td>已取消</td><td>云台停在原位。检查器材和线缆后可重新启动。</td></tr></tbody></table>
+<h2 id="accuracy">二次校验后为什么还会调整？</h2>
+<p>在「设置 → 对准」中可以修改误差阈值和调整次数上限。默认阈值为 <strong>60″（1 角分）</strong>，默认最多调整 <strong>2 次</strong>。</p>
+<p>例如，第一次校验后还差 75″，超过默认阈值且次数尚有余量，云台会再调一次。如果读数为 45″，就已经达到默认目标。达到次数上限后，即使误差仍偏大也会停止调整，请看最终读数再决定是否拍摄。</p>
+<h2 id="blind">天极被楼房或树木挡住怎么办？</h2>
+<p>夜间无需手动切换。内置相机能看到足够的星点时，云台会自动进入盲对准。它先解析可见星区来确定当前朝向，再推算天极方向和需要移动的角度。</p>
+<div class="zg-callout"><strong>夜间盲对准的精度</strong><p>底座调平、设备正常、观测地坐标准确，且星图能成功解析时，盲对准误差可控制在 3 角分以内。实际结果受观测条件影响。</p></div>
+<p>如果相机前方整片天空都被挡住，或镜头起雾看不到星点，请先<a href="/zh/zenit-align-mini/troubleshooting#sky">排查星图问题</a>。只调高调整次数上限无法解决星图解析失败。</p>
+<h3>白天可以盲对准吗？</h3><p>日间盲对准尚未开放，计划通过后续固件更新提供。届时将结合内置传感器、观测地点坐标、海拔和时间，也可借助太阳位置辅助计算。切勿将望远镜指向太阳。</p>
+<h2 id="guard">长时间拍摄怎样复查极轴？</h2>
+<p>「极轴守护」默认关闭。需要时，在「设置 → 对准」中开启。天极可见时，云台默认每分钟复查一次，偏差超过 <b>5 角分</b> 时自动重新对准。复查间隔和触发阈值均可修改。</p>
+<p>刚才的 1 角分决定本轮对准是否继续调整。这里的 5 角分决定对准完成后，何时再次启动对准。测量<a href="/zh/zenit-align-mini/offset#measure">安装偏移</a>前，请先关闭极轴守护，以免测量期间云台发生移动。</p>
+<p class="zg-more"><a href="/zh/zenit-align-mini">返回产品指南</a>　<a href="/zenit-align-mini/zenit-align-mini-zh-v2-1.pdf">中文说明书 PDF</a></p>
+</div>
