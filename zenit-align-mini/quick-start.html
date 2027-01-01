@@ -2,7 +2,7 @@
 title: 第一次使用 Zenit Align Mini
 description: 从开箱架设、供电和首次校准，到全自动对极轴、目视观星与固件更新。
 published: true
-date: 2027-01-01T08:50:48.581Z
+date: 2027-01-01T08:52:21.342Z
 tags: zenit align mini, 天文智能云台
 editor: code
 dateCreated: 2027-01-01T08:23:46.225Z
@@ -30,12 +30,13 @@ dateCreated: 2027-01-01T08:23:46.225Z
 <ul><li><b>网页启动</b>　在主页点「开始对准」。如需中止，点「停止」。</li>
 <li><b>机身启动</b>　看到「就绪」时单击并松开。屏幕提示「按住开始」后，在 5 秒内再次按住约 1.5 秒，确认启动。</li></ul>
 <p>云台拍摄并解析星图，自动调整极轴，再拍一张星图校验剩余误差。看到「对准成功」后，检查读数是否满足拍摄要求。若结果为估算值，先检查水平，再重新对准。</p>
-<p>默认误差阈值为 60 角秒（1 角分），默认最多调整 2 次。阈值和次数都能在「设置 → 对准」中修改。实际误差请看最终读数。</p>
-<p><a href="/zh/zenit-align-mini/polar-alignment#result">怎么看已校验、估算结果和未校验？</a>　<a href="/zh/zenit-align-mini/polar-alignment#accuracy">二次校验后还会调整吗？</a></p>
+<h3>二次校验后，还会继续调整吗？</h3>
+<p>如果剩余误差仍超过阈值，并且还没达到调整次数上限，云台会继续调整。默认阈值为 60 角秒（1 角分），默认最多调整 2 次。两项都能在「设置 → 对准」中修改。</p>
+<p><a href="/zh/zenit-align-mini/polar-alignment#result">怎么看已校验、估算结果和未校验？</a>　<a href="/zh/zenit-align-mini/polar-alignment#accuracy">查看调整次数和读数示例</a></p>
 <h2 id="blind">天极被遮挡怎么办？</h2>
 <p>夜间，楼房或树木挡住天极时，只要内置相机还能看到星点，云台就会<strong>自动进入盲对准</strong>。云台先解析可见星区，确定当前朝向，再按推算的方向和角度移动到位。</p>
 <div class="zg-callout"><div><strong>盲对准误差可控制在 3 角分以内</strong><p>这一精度要求底座已调平、设备工作正常、观测地点坐标准确，且内置相机能拍到可供解析的星点。实际结果受观测条件影响。</p></div></div>
-<p>日间盲对准尚未开放。<a href="/zh/zenit-align-mini/polar-alignment#blind">查看夜间盲对准条件与日间功能计划</a></p>
+<h3>白天可以对准吗？</h3><p>日间盲对准尚未开放。<a href="/zh/zenit-align-mini/polar-alignment#blind">查看夜间盲对准条件与日间功能计划</a></p>
 <h2 id="guard">长时间拍摄时，如何监测极轴？</h2>
 <p>「极轴守护」默认关闭。需要时，在「设置 → 对准」中开启。天极可见时，云台默认<strong>每分钟复查一次</strong>，偏差<strong>超过 5 角分</strong>时会自动重新对准。复查间隔和触发阈值都可以修改。<a href="/zh/zenit-align-mini/polar-alignment#guard">了解极轴守护与对准阈值的区别</a></p>
 <h2 id="visual">今晚，想看哪颗星？</h2>
